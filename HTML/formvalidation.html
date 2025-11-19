@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+</head>
+<body>
+    <form>
+        <fieldset>
+        <legend>personal information</legend>
+        <label for="user">Username:</label>
+        <input type="text" id="user" name="username">
+        <p id="error" style="color: red;"></p>
+        <br>
+        <br>
+
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+        <br>
+        <br>
+
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password">
+        <br>
+        <input type="submit" value="Submit">
+        </fieldset>
+    </form>
+
+    <script>
+        f = document.querySelector('form');
+        f.addEventListener("submit", (even) => {
+              even.preventDefault(); // data reset 
+
+           let un = document.getElementById("user").value.trim();
+           let unregex = /^[A-Za-z]+$/;
+
+           let email = document.getElementById("email").value.trim();
+           let emailregex = /^[a-z0-9]+@[a-z]+\.[a-z]+$/;
+
+           let password = document.getElementById("password").value.trim();
+           let passwordregex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+
+           if (!passwordregex.test(password)) {
+            alert("invalid password");
+           } else {
+            alert("valid password");
+           }
+
+           if (!emailregex.test(email)) {
+            alert("invalid email adress");
+           } else {
+            alert("Valid email address");
+           }
+
+           if (un === "") {
+           // alert("User name can not be empty");
+            document.getElementById("error").innerHTML = "<i>User name can not be empty</i>";
+           } else if (un.length <= 2) {
+            alert("user name must be more then 2 characters");
+           } else if (un.length >= 30) {
+            alert("user name most be less then 30 characters");
+           } else if (!unregex.test(un)) {
+            alert("user name must be only letters");
+           } else {
+            alert("form submitted succesfully");
+           }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in css</title>
+    <style>
+        body {
+            width: 100px;
+            height: 100px;
+            background-color: lightpink;
+            animation-name: example;
+            animation-duration: 7s;
+            animation-iteration-count: infinite;
+        }
+        h1 {
+            animation-name: fadeout;
+            /*animation-name: fadein;*/
+            animation-duration: 10s;
+            animation-iteration-count: 2;
+            animation-fill-mode: both;
+            animation-delay: 4s;
+            
+        }
+        @keyframes example {
+            0% {background-color: red;}
+            25% {background-color: blue;}
+            50% {background-color: green;}
+            75% {background-color: orange;}
+            90% {background-color: purple;}
+            100% {background-color: yellow;}
+        }
+        @keyframes fadeout {
+            0% {opacity: 1;}
+            100% {opacity: 0;}
+        }
+       /* @keyframes fadein {
+            0% {opacity: 0;}
+            100% {opacity: 1;}
+        }*/
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Hello world</h1>
+    </div>
+</body>
+</html>

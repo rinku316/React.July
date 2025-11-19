@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventListener</title>
+
+    <style>
+        #box {
+            width: 200px;
+            height: 200px;
+            background-color: lightblue;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+    <p id="para"> Out put here:</p>
+    <input type="text" id="pi">
+    <h1 id="output">:)</h1>
+    
+    <Script>
+
+
+        // Keyboard events
+        const op = document.getElementById('pi');
+        op.addEventListener('keydown', (e) => {
+            console.log(`keydown passed, (keydown): ${e.key}`);
+        });
+     
+        op.addEventListener('keyup', (e) => {
+            console.log(`keyup passed, (keyup): ${e.key}`);
+        });
+
+       // op.addEventListener('keypress', (even) => {
+         //   console.log(`he used is : ${even.key}`);
+       // });
+
+        op.addEventListener("keypress", (eve) => {
+            const key = eve.key;
+            if (/^[a-zA-Z0-9]$/i.test(key)) {
+                keyOutput.textContent = `You pressed: ${key}`;
+            } else {
+                keyOutput.textContent = "Only alphabets & numbers allowed!";
+            }
+        });
+
+
+        // click events
+        const box = document.getElementById("box");
+        box.addEventListener("click", () => {
+            box.style.backgroundColor = "red";
+            alert("Box clicked!");
+        });
+
+        // double click events
+        box.addEventListener("dblclick", () => {
+            box.style.backgroundColor = "lightblue";
+        });
+
+        // mouseover events
+        box.addEventListener("mouseover", () => {
+            box.style.backgroundColor = "yellow";
+        });
+
+        // mouseout events
+        box.addEventListener("m", () => {
+            box.style.backgroundColor = "white";
+        });
+
+        box.addEventListener("mousemove", (event) => {
+           // box.innerText = `X : ${event.offsetX} Y : ${event.offsetY}`;
+           document.getElementById('para').textContent = `X : ${event.offsetX} Y : ${event.offsetY}`;
+        });
+    </Script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            height: 200vh;
+        }
+        .p-div {
+            height: 50px;
+            width: 100%;
+            border: 2px solid blue;
+            background-color: lightgray;
+            position: absolute; /*static, relative, absolute, fixed, sticky*/
+            top: 50px;
+            position: sticky;
+            top: 0px;
+        }
+        .c-div{
+            height: 50px;
+            width: 400px;
+            border: 2px solid red;
+            background-color: lightgreen;
+            position: fixed;/*static, relative, absolute, fixed, sticky*/
+            bottom: 0px;
+            right: 0px;
+        }
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat dolorum quos et dolore officia ea obcaecati natus aspernatur eaque nemo. Quas ea reiciendis, recusandae consequatur magnam distinctio eveniet esse modi?</p>
+        
+        <br>
+        <div class="p-div"> nav bar
+            <div class="c-div">
+                feedBack
+            </div>
+        </div>    
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute Dom</title>
+</head>
+<body>
+    <h2>Attribute Manipulation</h2>
+    <br>
+    <a href="https://www.kodnest.com">Click here for kodnest</a>
+    <button onclick="setAttr()">Set Attribute</button>
+    <br>
+    <button onclick="getAttr()">Get Attribute</button>
+    <br>
+    <button onclick="removeAttr()">remove Attribute</button>
+    <br>
+
+    <Script>
+        let link = document.querySelector("a");
+        function setAttr() {
+            link.setAttribute("href", "https://www.google.com/");
+            link.textContent = "Click for Google";
+        }
+
+        function getAttr() {
+            let url = link.getAttribute("href");
+            alert("The link URL is: " + url);
+        }
+        function removeAttr() {
+            link.removeAttribute("href");
+        }
+    </Script>
+</body>
+</html>

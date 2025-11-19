@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom name</title>
+</head>
+<body>
+    <label> Enter Your name</label>
+    <input type="text" name="username" placeholder="Your First Name">
+    <input type="text" name="username" placeholder="Your Last Name">
+
+    <button onclick="showValue()"> Click Me</button>
+
+    <p id="demo"></p>
+
+    <Script>
+        function showValue() {
+            let users = document.getElementsByName("username");
+            let allValues = "";
+
+            for (let i = 0; i < users.length; i++) {
+                allValues += users[i].value + " ";
+            }
+
+            document.getElementById("demo").innerText = allValues.trim();
+        }
+    </Script>
+</body>
+</html>

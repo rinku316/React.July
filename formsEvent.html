@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            height: 2000vh;
+        }
+    </style>
+</head>
+<body>
+    <h1>Form & Input Events Demo</h1>
+    <form id="myForm">
+        <label for="name">Enter Your Name:</label> <br>
+        <input type="text" id="name" name="name" required placeholder="Enter your name">
+        <br><br>
+        <input type="submit" value="Submit">
+
+    </form>
+
+
+    <Script>
+        // submit event
+        document.querySelector('#myForm').addEventListener('submit', (event) => {
+            event.preventDefault();
+            alert('Form submitted successfully!');
+        })
+       
+        // change event
+        document.querySelector('#name').addEventListener('change', (event) => {
+            console.log('Change event fired. Final value: ' + event.target.value);
+        })
+
+        // focus event
+        document.querySelector('#name').addEventListener('focus', (event) => {
+            console.log('Input field focused');
+        });
+
+        // blur event
+        document.querySelector('#name').addEventListener('blur', (event) => {
+            console.log('Input field lost focus');
+        })
+
+        // input event
+        document.querySelector('#name').addEventListener('input', (event) => {
+            console.log(`Current value:  + ${event.target.value}`);
+        })
+
+
+        //Window Events
+
+        // DOMContentLoaded event
+        document.addEventListener('DOMContentLoaded', (event) => {
+            console.log('DOM fully loaded and parsed');
+        });
+
+        // resize event
+        window.addEventListener('resize', (event) => {
+            console.log('window resized');
+        });
+
+        // scroll event
+        window.addEventListener('scroll', (event) => {
+            console.log('window scrolled');
+        });
+    </Script>
+</body>
+</html>

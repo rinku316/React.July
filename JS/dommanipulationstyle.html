@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Style</title>
+    <style>
+        .highlight {
+            background-color: brown;
+            color: black;
+            font-weight: bold;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h2>Dom manipulation using classes</h2>
+    <button onclick="addhighlight()">Add Highlight</button>
+    <button onclick="removehighlight()">Remove Highlight</button>
+    <button onclick="togglehighlight()">Toggle Highlight</button>
+    <button onclick="checkhighlight()">Check Highlight</button>
+
+    <br>
+    <!-- Light mode and dark mode-->
+    <button onclick="lightmode()">LightMode</button>
+    <button onclick="darkmode()">DarkMode</button>
+
+    <Script>
+        let text  = document.querySelector("h2");
+        function addhighlight() {
+            text.classList.add("highlight");
+        }
+
+        function removehighlight() {
+            text.classList.remove("highlight");
+        }
+
+        function togglehighlight() {
+            text.classList.toggle("highlight");
+        }
+
+        function checkhighlight() {
+            if (text.classList.contains("highlight")) {
+                alert("Highlight class is present!");
+
+            } else {
+                alert("Highlight class is not present!");
+            }
+            
+        }
+
+        //Light mode and dar mode function
+        function lightmode() {
+            document.body.style.backgroundColor = "white";
+            document.body.style.color = "black";
+        }
+
+        function darkmode() {
+            document.body.style.backgroundColor = "black";
+            document.body.style.color = "white";
+        }
+    </Script>
+</body>
+</html>

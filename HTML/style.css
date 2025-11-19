@@ -1,0 +1,37 @@
+/* Universal selectors-*/
+* {
+    color: orange;
+}
+
+/*Grouping selectors*/
+p , h1 {
+    background-color: pink;
+}
+
+/*tag / element selector*/
+h1 {
+    color: red;
+}
+
+p {
+    color: blue;
+}
+
+#para {
+    background-color: green;
+}
+
+#heading {
+    background-color: yellow;
+}
+
+.podd {
+    text-align: center;
+}
+
+.uline {
+    text-decoration: underline;
+}
+
+
+

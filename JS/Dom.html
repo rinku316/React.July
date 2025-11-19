@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <h1 id="heading">Heading</h1>
+    <h2 id="h">heading</h2>
+    <p class="p">Para</p>
+    <p class="p">Para P1</p>
+    <p >Para P2</p>
+    <p class="p">Para P3</p>
+    <p >Para P4</p>
+
+    
+    <button onclick="change()"> Click for change </button>
+
+    
+
+    <Script>
+
+    
+        document.querySelector("#h").style.backgroundColor = "purple";
+        const para = document.querySelectorAll("p");
+        for (let i = 0; i < para.length; i++) {
+            para[i].style.backgroundColor = "pink";
+        }
+
+        const paras = document.getElementsByClassName("p");
+        for (let i = 0; i < paras.length; i++) {
+            paras[i].style.color = "purple";
+            paras[i].style.fontWeight = "bold";
+            paras[i].style.backgroundColor = "yellow";
+            paras[i].innerText = "Odd Para";
+        }
+
+        function change() {
+        document.getElementsByTagName("h1")[0].style.color = "blue";
+        document.getElementsByTagName("p")[0].style.color = "red";
+        document.getElementsByTagName("p")[3].style.backgroundColor = "green";
+
+        const para = document.getElementsByTagName("p");  
+        for (let i = 0; i < para.length; i++) {
+            para[i].style.backgroundColor = "yellow";
+            para[i].style.fontSize = "20px";
+        }
+
+        //document.getElementById("heading").textContent = "Hello JavaScript";
+        let change = document.getElementById("heading");
+        change.style.color = "red";
+        change.style.fontSize = "40px";
+        change.style.backgroundColor = "purple";
+        change.style.fontWeight = "bold";
+        
+    }
+    </Script>
+</body>
+</html>

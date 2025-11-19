@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulation</title>
+    <style>
+        div {
+            background-color: rgb(102, 113, 207);
+            border: 4px solid black;
+            width: 500px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dom Manipulation</h1>
+    <h4>Add or Remove</h4>
+    <button onclick="addBox()">Add Box</button>
+    <button onclick="removeBox()">Remove Box</button>
+
+    <Script>
+        function addBox() {
+            let b = document.querySelector("body");
+            let mydiv = document.createElement("div");
+            b.appendChild(mydiv);
+        }
+
+        function removeBox() {
+            let b = document.querySelector("body");
+            let mydiv = document.querySelector("div");
+            b.removeChild(mydiv);
+        }
+    </Script>
+</body>
+</html>

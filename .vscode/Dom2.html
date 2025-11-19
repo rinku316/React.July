@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom2</title>
+</head>
+<body>
+    <h1 class="h1">Heading</h1>
+    <h2 class="h">Heading</h2>
+    <p class = "p">Para1</p>
+    <p id="para">Para2</p>
+    <p class = "p">Para3</p>
+    <p class = "p">Para4</p>
+
+    <button onclick="getChange()">Click me</button>
+
+
+    <Script>
+        function getChange() {
+
+        document.getElementsByTagName("h2")[0].style.backgroundColor ="brown";
+        document.getElementById("para").style.color = "blue";
+
+        const para = document.getElementsByClassName("p");
+        for (let i = 0; i < para.length; i++) {
+            para[i].innerText = "Paragraph";
+            para[i].style.backgroundColor = "pink";
+            para[i].style.fontSize = "30px";
+        } 
+    }
+    </Script>
+</body>
+</html>
